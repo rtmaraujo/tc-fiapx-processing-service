@@ -1,5 +1,8 @@
 # tc-fiapx-processing-service
 
+[![CI](https://github.com/rtmaraujo/tc-fiapx-processing-service/actions/workflows/ci.yml/badge.svg)](https://github.com/rtmaraujo/tc-fiapx-processing-service/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/rtmaraujo/tc-fiapx-processing-service/actions/workflows/codeql.yml/badge.svg)](https://github.com/rtmaraujo/tc-fiapx-processing-service/actions/workflows/codeql.yml)
+
 Microsservico de processamento do FIAP X (Fase 5). Consome pedidos no Kafka, baixa o video do storage S3, extrai 1 frame por segundo com FFmpeg, gera um ZIP e publica o resultado.
 
 ## Stack
